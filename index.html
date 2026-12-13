@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creator Calculators has moved</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://ajirich-creator.github.io/creator-calculators/">
+<meta http-equiv="refresh" content="0; url=https://ajirich-creator.github.io/creator-calculators/">
+<script>
+(function () {
+  var base = "https://ajirich-creator.github.io/creator-calculators/";
+  var prefix = "/creator-calculators";
+  var path = window.location.pathname || "/";
+  var rest = "";
+  if (path === prefix || path === prefix + "/") {
+    rest = "";
+  } else if (path.indexOf(prefix + "/") === 0) {
+    rest = path.slice(prefix.length + 1);
+  } else {
+    rest = path.replace(/^\/+/, "");
+  }
+  var target = base + rest + (window.location.search || "") + (window.location.hash || "");
+  window.location.replace(target);
+})();
+</script>
+</head>
+<body>
+<p>Creator Calculators has moved to
+<a href="https://ajirich-creator.github.io/creator-calculators/">ajirich-creator.github.io/creator-calculators</a>.</p>
+</body>
+</html>

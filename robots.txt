@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ajirich-creator.github.io/creator-calculators/sitemap.xml
